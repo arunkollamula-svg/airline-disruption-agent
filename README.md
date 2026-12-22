@@ -45,6 +45,7 @@ python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 cp .env.example .env             # then add your Anthropic API key
+```
 
 ## Synthetic data
 
@@ -56,4 +57,4 @@ python -m pytest
 ```
 
 The demo clock is fixed at 15 January 2027, 08:00 Kuwait time. `tests/scenarios.json` lists the situation behind each booking and what the policy says the passenger should get.
-```
+
