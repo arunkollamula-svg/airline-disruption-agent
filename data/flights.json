@@ -1,0 +1,383 @@
+{
+  "as_of": "2027-01-15T08:00:00+03:00",
+  "flights": [
+    {
+      "flight_id": "DN201-2027-01-15",
+      "flight_number": "DN201",
+      "origin": "KWI",
+      "destination": "RUH",
+      "distance_km": 491,
+      "scheduled_departure": "2027-01-15T13:00:00+03:00",
+      "scheduled_arrival": "2027-01-15T14:05:00+03:00",
+      "estimated_departure": "2027-01-15T13:00:00+03:00",
+      "estimated_arrival": "2027-01-15T14:05:00+03:00",
+      "status": "ON_TIME",
+      "cause": null,
+      "cancellation_notified_at": null,
+      "seats_available": {
+        "economy": 20,
+        "business": 4
+      }
+    },
+    {
+      "flight_id": "DN203-2027-01-15",
+      "flight_number": "DN203",
+      "origin": "KWI",
+      "destination": "RUH",
+      "distance_km": 491,
+      "scheduled_departure": "2027-01-15T16:00:00+03:00",
+      "scheduled_arrival": "2027-01-15T17:05:00+03:00",
+      "estimated_departure": "2027-01-15T17:59:00+03:00",
+      "estimated_arrival": "2027-01-15T19:04:00+03:00",
+      "status": "DELAYED",
+      "cause": "CREW",
+      "cancellation_notified_at": null,
+      "seats_available": {
+        "economy": 20,
+        "business": 4
+      }
+    },
+    {
+      "flight_id": "DN221-2027-01-15",
+      "flight_number": "DN221",
+      "origin": "KWI",
+      "destination": "DOH",
+      "distance_km": 568,
+      "scheduled_departure": "2027-01-15T12:00:00+03:00",
+      "scheduled_arrival": "2027-01-15T13:15:00+03:00",
+      "estimated_departure": "2027-01-15T14:00:00+03:00",
+      "estimated_arrival": "2027-01-15T15:15:00+03:00",
+      "status": "DELAYED",
+      "cause": "OPERATIONAL",
+      "cancellation_notified_at": null,
+      "seats_available": {
+        "economy": 20,
+        "business": 4
+      }
+    },
+    {
+      "flight_id": "DN412-2027-01-15",
+      "flight_number": "DN412",
+      "origin": "KWI",
+      "destination": "DXB",
+      "distance_km": 854,
+      "scheduled_departure": "2027-01-15T14:30:00+03:00",
+      "scheduled_arrival": "2027-01-15T17:05:00+04:00",
+      "estimated_departure": "2027-01-15T18:30:00+03:00",
+      "estimated_arrival": "2027-01-15T21:05:00+04:00",
+      "status": "DELAYED",
+      "cause": "TECHNICAL",
+      "cancellation_notified_at": null,
+      "seats_available": {
+        "economy": 20,
+        "business": 4
+      }
+    },
+    {
+      "flight_id": "DN414-2027-01-15",
+      "flight_number": "DN414",
+      "origin": "KWI",
+      "destination": "DXB",
+      "distance_km": 854,
+      "scheduled_departure": "2027-01-15T18:00:00+03:00",
+      "scheduled_arrival": "2027-01-15T20:35:00+04:00",
+      "estimated_departure": "2027-01-15T22:00:00+03:00",
+      "estimated_arrival": "2027-01-16T00:35:00+04:00",
+      "status": "DELAYED",
+      "cause": "WEATHER",
+      "cancellation_notified_at": null,
+      "seats_available": {
+        "economy": 20,
+        "business": 4
+      }
+    },
+    {
+      "flight_id": "DN601-2027-01-15",
+      "flight_number": "DN601",
+      "origin": "KWI",
+      "destination": "AMM",
+      "distance_km": 1180,
+      "scheduled_departure": "2027-01-15T11:00:00+03:00",
+      "scheduled_arrival": "2027-01-15T13:00:00+03:00",
+      "estimated_departure": "2027-01-15T14:30:00+03:00",
+      "estimated_arrival": "2027-01-15T16:30:00+03:00",
+      "status": "DELAYED",
+      "cause": "SECURITY",
+      "cancellation_notified_at": null,
+      "seats_available": {
+        "economy": 20,
+        "business": 4
+      }
+    },
+    {
+      "flight_id": "DN701-2027-01-15",
+      "flight_number": "DN701",
+      "origin": "KWI",
+      "destination": "CAI",
+      "distance_km": 1602,
+      "scheduled_departure": "2027-01-15T10:30:00+03:00",
+      "scheduled_arrival": "2027-01-15T12:00:00+02:00",
+      "estimated_departure": "2027-01-15T13:40:00+03:00",
+      "estimated_arrival": "2027-01-15T14:50:00+02:00",
+      "status": "DELAYED",
+      "cause": "CREW",
+      "cancellation_notified_at": null,
+      "seats_available": {
+        "economy": 20,
+        "business": 4
+      }
+    },
+    {
+      "flight_id": "DN721-2027-01-15",
+      "flight_number": "DN721",
+      "origin": "KWI",
+      "destination": "IST",
+      "distance_km": 2191,
+      "scheduled_departure": "2027-01-15T09:30:00+03:00",
+      "scheduled_arrival": "2027-01-15T12:45:00+03:00",
+      "estimated_departure": "2027-01-15T12:30:00+03:00",
+      "estimated_arrival": "2027-01-15T15:45:00+03:00",
+      "status": "DELAYED",
+      "cause": "OPERATIONAL",
+      "cancellation_notified_at": null,
+      "seats_available": {
+        "economy": 20,
+        "business": 4
+      }
+    },
+    {
+      "flight_id": "DN831-2027-01-15",
+      "flight_number": "DN831",
+      "origin": "KWI",
+      "destination": "HYD",
+      "distance_km": 3372,
+      "scheduled_departure": "2027-01-15T15:00:00+03:00",
+      "scheduled_arrival": "2027-01-15T22:15:00+05:30",
+      "estimated_departure": "2027-01-15T20:00:00+03:00",
+      "estimated_arrival": "2027-01-16T03:15:00+05:30",
+      "status": "DELAYED",
+      "cause": "TECHNICAL",
+      "cancellation_notified_at": null,
+      "seats_available": {
+        "economy": 20,
+        "business": 4
+      }
+    },
+    {
+      "flight_id": "DN801-2027-01-15",
+      "flight_number": "DN801",
+      "origin": "KWI",
+      "destination": "BOM",
+      "distance_km": 2758,
+      "scheduled_departure": "2027-01-15T13:30:00+03:00",
+      "scheduled_arrival": "2027-01-15T19:55:00+05:30",
+      "estimated_departure": "2027-01-15T21:30:00+03:00",
+      "estimated_arrival": "2027-01-16T03:55:00+05:30",
+      "status": "DELAYED",
+      "cause": "ATC",
+      "cancellation_notified_at": null,
+      "seats_available": {
+        "economy": 20,
+        "business": 4
+      }
+    },
+    {
+      "flight_id": "DN901-2027-01-15",
+      "flight_number": "DN901",
+      "origin": "KWI",
+      "destination": "LHR",
+      "distance_km": 4675,
+      "scheduled_departure": "2027-01-15T09:00:00+03:00",
+      "scheduled_arrival": "2027-01-15T12:20:00+00:00",
+      "estimated_departure": "2027-01-15T15:00:00+03:00",
+      "estimated_arrival": "2027-01-15T18:20:00+00:00",
+      "status": "DELAYED",
+      "cause": "CREW",
+      "cancellation_notified_at": null,
+      "seats_available": {
+        "economy": 20,
+        "business": 4
+      }
+    },
+    {
+      "flight_id": "DN510-2027-01-15",
+      "flight_number": "DN510",
+      "origin": "KWI",
+      "destination": "JED",
+      "distance_km": 1219,
+      "scheduled_departure": "2027-01-15T10:00:00+03:00",
+      "scheduled_arrival": "2027-01-15T12:00:00+03:00",
+      "estimated_departure": null,
+      "estimated_arrival": null,
+      "status": "CANCELLED",
+      "cause": "TECHNICAL",
+      "cancellation_notified_at": "2027-01-15T06:30:00+03:00",
+      "seats_available": {
+        "economy": 20,
+        "business": 4
+      }
+    },
+    {
+      "flight_id": "DN512-2027-01-15",
+      "flight_number": "DN512",
+      "origin": "KWI",
+      "destination": "JED",
+      "distance_km": 1219,
+      "scheduled_departure": "2027-01-15T11:30:00+03:00",
+      "scheduled_arrival": "2027-01-15T13:30:00+03:00",
+      "estimated_departure": "2027-01-15T11:30:00+03:00",
+      "estimated_arrival": "2027-01-15T13:30:00+03:00",
+      "status": "ON_TIME",
+      "cause": null,
+      "cancellation_notified_at": null,
+      "seats_available": {
+        "economy": 9,
+        "business": 0
+      }
+    },
+    {
+      "flight_id": "DN514-2027-01-15",
+      "flight_number": "DN514",
+      "origin": "KWI",
+      "destination": "JED",
+      "distance_km": 1219,
+      "scheduled_departure": "2027-01-15T20:00:00+03:00",
+      "scheduled_arrival": "2027-01-15T22:00:00+03:00",
+      "estimated_departure": "2027-01-15T20:00:00+03:00",
+      "estimated_arrival": "2027-01-15T22:00:00+03:00",
+      "status": "ON_TIME",
+      "cause": null,
+      "cancellation_notified_at": null,
+      "seats_available": {
+        "economy": 20,
+        "business": 4
+      }
+    },
+    {
+      "flight_id": "DN811-2027-01-15",
+      "flight_number": "DN811",
+      "origin": "KWI",
+      "destination": "DEL",
+      "distance_km": 2830,
+      "scheduled_departure": "2027-01-15T14:00:00+03:00",
+      "scheduled_arrival": "2027-01-15T20:30:00+05:30",
+      "estimated_departure": null,
+      "estimated_arrival": null,
+      "status": "CANCELLED",
+      "cause": "CREW",
+      "cancellation_notified_at": "2026-12-28T14:00:00+03:00",
+      "seats_available": {
+        "economy": 20,
+        "business": 4
+      }
+    },
+    {
+      "flight_id": "DN813-2027-01-15",
+      "flight_number": "DN813",
+      "origin": "KWI",
+      "destination": "DEL",
+      "distance_km": 2830,
+      "scheduled_departure": "2027-01-15T15:30:00+03:00",
+      "scheduled_arrival": "2027-01-15T22:00:00+05:30",
+      "estimated_departure": "2027-01-15T15:30:00+03:00",
+      "estimated_arrival": "2027-01-15T22:00:00+05:30",
+      "status": "ON_TIME",
+      "cause": null,
+      "cancellation_notified_at": null,
+      "seats_available": {
+        "economy": 20,
+        "business": 4
+      }
+    },
+    {
+      "flight_id": "DN611-2027-01-15",
+      "flight_number": "DN611",
+      "origin": "KWI",
+      "destination": "BEY",
+      "distance_km": 1287,
+      "scheduled_departure": "2027-01-15T12:00:00+03:00",
+      "scheduled_arrival": "2027-01-15T13:05:00+02:00",
+      "estimated_departure": null,
+      "estimated_arrival": null,
+      "status": "CANCELLED",
+      "cause": "AIRPORT_CLOSURE",
+      "cancellation_notified_at": "2027-01-15T06:30:00+03:00",
+      "seats_available": {
+        "economy": 20,
+        "business": 4
+      }
+    },
+    {
+      "flight_id": "DN613-2027-01-15",
+      "flight_number": "DN613",
+      "origin": "KWI",
+      "destination": "BEY",
+      "distance_km": 1287,
+      "scheduled_departure": "2027-01-15T21:00:00+03:00",
+      "scheduled_arrival": "2027-01-15T22:05:00+02:00",
+      "estimated_departure": "2027-01-15T21:00:00+03:00",
+      "estimated_arrival": "2027-01-15T22:05:00+02:00",
+      "status": "ON_TIME",
+      "cause": null,
+      "cancellation_notified_at": null,
+      "seats_available": {
+        "economy": 0,
+        "business": 0
+      }
+    },
+    {
+      "flight_id": "DN611-2027-01-16",
+      "flight_number": "DN611",
+      "origin": "KWI",
+      "destination": "BEY",
+      "distance_km": 1287,
+      "scheduled_departure": "2027-01-16T12:00:00+03:00",
+      "scheduled_arrival": "2027-01-16T13:05:00+02:00",
+      "estimated_departure": "2027-01-16T12:00:00+03:00",
+      "estimated_arrival": "2027-01-16T13:05:00+02:00",
+      "status": "ON_TIME",
+      "cause": null,
+      "cancellation_notified_at": null,
+      "seats_available": {
+        "economy": 20,
+        "business": 4
+      }
+    },
+    {
+      "flight_id": "DN921-2027-01-15",
+      "flight_number": "DN921",
+      "origin": "KWI",
+      "destination": "CDG",
+      "distance_km": 4405,
+      "scheduled_departure": "2027-01-15T10:00:00+03:00",
+      "scheduled_arrival": "2027-01-15T14:00:00+01:00",
+      "estimated_departure": null,
+      "estimated_arrival": null,
+      "status": "CANCELLED",
+      "cause": "OPERATIONAL",
+      "cancellation_notified_at": "2027-01-15T06:30:00+03:00",
+      "seats_available": {
+        "economy": 20,
+        "business": 4
+      }
+    },
+    {
+      "flight_id": "DN923-2027-01-15",
+      "flight_number": "DN923",
+      "origin": "KWI",
+      "destination": "CDG",
+      "distance_km": 4405,
+      "scheduled_departure": "2027-01-15T11:45:00+03:00",
+      "scheduled_arrival": "2027-01-15T15:45:00+01:00",
+      "estimated_departure": "2027-01-15T11:45:00+03:00",
+      "estimated_arrival": "2027-01-15T15:45:00+01:00",
+      "status": "ON_TIME",
+      "cause": null,
+      "cancellation_notified_at": null,
+      "seats_available": {
+        "economy": 20,
+        "business": 4
+      }
+    }
+  ]
+}

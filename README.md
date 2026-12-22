@@ -11,7 +11,7 @@ Built on Anthropic Claude with a layered agentic architecture: tools, guardrails
 🚧 Work in progress — built step by step.
 
 - [x] Step 1: project setup and disruption policy
-- [ ] Step 2: synthetic flight and booking data
+- [x] Step 2: synthetic flight and booking data
 - [ ] Step 3: policy engine (compensation calculated in code)
 - [ ] Step 4: airline tools with verification gate
 - [ ] Step 5: Claude agent loop
@@ -45,4 +45,15 @@ python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 cp .env.example .env             # then add your Anthropic API key
+
+## Synthetic data
+
+The files in `data/` are written by a script, so they can be rebuilt at any time:
+
+```bash
+python scripts/generate_data.py
+python -m pytest
+```
+
+The demo clock is fixed at 15 January 2027, 08:00 Kuwait time. `tests/scenarios.json` lists the situation behind each booking and what the policy says the passenger should get.
 ```

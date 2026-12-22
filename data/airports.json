@@ -1,0 +1,100 @@
+[
+  {
+    "code": "KWI",
+    "city": "Kuwait City",
+    "latitude": 29.2266,
+    "longitude": 47.9689,
+    "utc_offset_hours": 3
+  },
+  {
+    "code": "RUH",
+    "city": "Riyadh",
+    "latitude": 24.9576,
+    "longitude": 46.6988,
+    "utc_offset_hours": 3
+  },
+  {
+    "code": "DOH",
+    "city": "Doha",
+    "latitude": 25.2731,
+    "longitude": 51.6081,
+    "utc_offset_hours": 3
+  },
+  {
+    "code": "DXB",
+    "city": "Dubai",
+    "latitude": 25.2528,
+    "longitude": 55.3644,
+    "utc_offset_hours": 4
+  },
+  {
+    "code": "JED",
+    "city": "Jeddah",
+    "latitude": 21.6796,
+    "longitude": 39.1565,
+    "utc_offset_hours": 3
+  },
+  {
+    "code": "AMM",
+    "city": "Amman",
+    "latitude": 31.7226,
+    "longitude": 35.9932,
+    "utc_offset_hours": 3
+  },
+  {
+    "code": "BEY",
+    "city": "Beirut",
+    "latitude": 33.8209,
+    "longitude": 35.4884,
+    "utc_offset_hours": 2
+  },
+  {
+    "code": "CAI",
+    "city": "Cairo",
+    "latitude": 30.1219,
+    "longitude": 31.4056,
+    "utc_offset_hours": 2
+  },
+  {
+    "code": "IST",
+    "city": "Istanbul",
+    "latitude": 41.2753,
+    "longitude": 28.7519,
+    "utc_offset_hours": 3
+  },
+  {
+    "code": "BOM",
+    "city": "Mumbai",
+    "latitude": 19.0887,
+    "longitude": 72.8679,
+    "utc_offset_hours": 5.5
+  },
+  {
+    "code": "DEL",
+    "city": "Delhi",
+    "latitude": 28.5665,
+    "longitude": 77.1031,
+    "utc_offset_hours": 5.5
+  },
+  {
+    "code": "HYD",
+    "city": "Hyderabad",
+    "latitude": 17.2403,
+    "longitude": 78.4294,
+    "utc_offset_hours": 5.5
+  },
+  {
+    "code": "CDG",
+    "city": "Paris",
+    "latitude": 49.0097,
+    "longitude": 2.5479,
+    "utc_offset_hours": 1
+  },
+  {
+    "code": "LHR",
+    "city": "London",
+    "latitude": 51.4706,
+    "longitude": -0.4619,
+    "utc_offset_hours": 0
+  }
+]
